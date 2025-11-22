@@ -79,16 +79,14 @@ This module applies the following security controls:
 
 Made with 💻 by a Cloud Security Engineer, for Cloud Security Engineers.
 
-----
+---
 
 ## 👨‍💻 Author
 
-[Abdullrahman Wasfi](https://www.linkedin.com/in/abdullrahmanwasfi)
+[Abdullrahman Alhawamdeh](https://www.linkedin.com/in/mr3bd)
+
+## 🌍 Website
+
+https://mr3bd.com
 
 Made with ❤️ using Terraform and AWS
-
----
-
-## 📄 License
-
-MIT License
